@@ -84,3 +84,19 @@ function KgToLbs(weight: number | string): number {
 
 console.log(KgToLbs(10));
 console.log(KgToLbs("10kg"));
+
+//intersection types
+type Draggable = {
+    drag: () => void
+}
+
+type Resizable = {
+    resize: () => void
+}
+
+type UIWidget = Draggable & Resizable;
+
+let textBox: UIWidget = {   
+    drag: () => {},
+    resize: () => {}
+};
