@@ -72,4 +72,15 @@ let employee: Employee = {
     }
  };
 
- 
+
+  
+function KgToLbs(weight: number | string): number {
+    //Narrowing
+    if (typeof weight === "number")
+        return weight * 2.20462;
+    else
+        return parseInt(weight) * 2.20462;
+}
+
+console.log(KgToLbs(10));
+console.log(KgToLbs("10kg"));

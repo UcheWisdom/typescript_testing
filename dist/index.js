@@ -44,4 +44,20 @@ function calculateTax(income, taxYear = 2022) {
     return income * 1.3;
 }
 console.log(calculateTax(10_000));
+let employee = {
+    id: 1,
+    name: "Mosh",
+    retire: (date) => {
+        console.log(date);
+    }
+};
+function KgToLbs(weight) {
+    //Narrowing
+    if (typeof weight === "number")
+        return weight * 2.20462;
+    else
+        return parseInt(weight) * 2.20462;
+}
+console.log(KgToLbs(10));
+console.log(KgToLbs("10kg"));
 export {};
