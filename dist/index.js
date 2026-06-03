@@ -76,4 +76,11 @@ function greet(name) {
     }
 }
 greet("wisdom");
+function getCustomer(id) {
+    return id === 0 ? null : { birthday: new Date() };
+}
+let customer = getCustomer(1);
+//if (customer !== null && customer !== undefined)
+//we are making use of property access operator to access the birthday property of the customer object
+console.log(customer?.birthday?.getFullYear());
 export {};
