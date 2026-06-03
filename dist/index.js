@@ -18,10 +18,10 @@ level = "a beginner";
 function render(document) {
     console.log(document);
 }
-//array
+//array 
 let numbers = [1, 2, 3];
 numbers.forEach(n => n.toString());
+//tuple
+//1, "Mosh"
 let user = [1, "Mosh"];
-console.log(user[0]);
-console.log(user[1]);
 export {};

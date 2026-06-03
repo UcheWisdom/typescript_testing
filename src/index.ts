@@ -27,7 +27,13 @@ function render(document: any){
     console.log(document);
 }
 
-//array
+
+//array 
 
 let numbers = [1, 2, 3];
 numbers.forEach(n => n.toString());
+
+//tuple
+//1, "Mosh"
+let user: [number, string] = [1, "Mosh"];
+user.
