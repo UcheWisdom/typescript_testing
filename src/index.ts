@@ -57,11 +57,15 @@ function calculateTax(income: number, taxYear: number = 2022): number {
 console.log(calculateTax(10_000));
 
 //objects
-let employee: {
+//type aliases
+type Employee = {
     readonly id: number,
     name: string
     retire: (date: Date) => void
-} = { id: 1, 
+}
+
+let employee: Employee = {
+    id: 1, 
     name: "Mosh",
     retire: (date: Date) => {
         console.log(date);
