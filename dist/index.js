@@ -60,4 +60,20 @@ function KgToLbs(weight) {
 }
 console.log(KgToLbs(10));
 console.log(KgToLbs("10kg"));
+let textBox = {
+    drag: () => { },
+    resize: () => { }
+};
+let quantity = 100;
+let metric = "cm";
+//nullable types
+function greet(name) {
+    if (name) {
+        console.log(name.toUpperCase());
+    }
+    else {
+        console.log("Hola!");
+    }
+}
+greet("wisdom");
 export {};
