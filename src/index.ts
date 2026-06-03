@@ -36,4 +36,13 @@ numbers.forEach(n => n.toString());
 //tuple
 //1, "Mosh"
 let user: [number, string] = [1, "Mosh"];
-user.
+
+//enums
+// const small = 1;
+// const medium = 2;
+// const large = 3;
+
+//PacalCase
+const enum Size { Small = 1, Medium, Large }
+let mySize: Size = Size.Large;
+console.log(mySize);
