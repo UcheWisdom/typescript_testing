@@ -52,7 +52,20 @@ function calculateTax(income: number, taxYear: number = 2022): number {
     if (taxYear > 2020)
         return income * 1.2;
     return income * 1.3;
-
 }
 
 console.log(calculateTax(10_000));
+
+//objects
+let employee: {
+    readonly id: number,
+    name: string
+    retire: (date: Date) => void
+} = { id: 1, 
+    name: "Mosh",
+    retire: (date: Date) => {
+        console.log(date);
+    }
+ };
+
+ 
