@@ -26,3 +26,8 @@ level = "a beginner";
 function render(document: any){
     console.log(document);
 }
+
+//array
+
+let numbers = [1, 2, 3];
+numbers.forEach(n => n.toString());
