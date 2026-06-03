@@ -37,4 +37,11 @@ var Size;
 })(Size || (Size = {}));
 let mySize = Size.Large;
 console.log(mySize);
+//functions
+function calculateTax(income, taxYear = 2022) {
+    if (taxYear > 2020)
+        return income * 1.2;
+    return income * 1.3;
+}
+console.log(calculateTax(10_000));
 export {};

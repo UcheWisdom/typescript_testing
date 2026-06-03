@@ -46,3 +46,13 @@ let user: [number, string] = [1, "Mosh"];
 const enum Size { Small = 1, Medium, Large }
 let mySize: Size = Size.Large;
 console.log(mySize);
+
+//functions
+function calculateTax(income: number, taxYear: number = 2022): number {
+    if (taxYear > 2020)
+        return income * 1.2;
+    return income * 1.3;
+
+}
+
+console.log(calculateTax(10_000));
